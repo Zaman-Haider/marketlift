@@ -11,10 +11,10 @@
   <meta property="og:title" content="MarketLift — Marketplace growth for ambitious brands">
   <meta property="og:description" content="Focused Amazon, TikTok Shop and eBay management for brands ready to grow.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f4f1e9">
+  <meta name="theme-color" content="#f2f3f9">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg:#f4f1e9;
@@ -625,6 +625,31 @@
     }
     @media (max-width:430px){.orbit-pill{font-size:.62rem;padding:7px 9px}.hero-actions .btn{width:100%}.mini-stat{padding:18px 14px}.metric{padding:32px 18px}.leader-card{grid-template-columns:1fr;padding:16px;gap:18px}.leader-portrait{width:min(100%,260px);margin-inline:auto}.leader-copy{text-align:center;padding-bottom:8px}.leader-index{margin-bottom:9px}.work-copy{padding:20px}.quote{font-size:1.75rem}.contact-email{font-size:.82rem}}
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hero h1 span,[data-reveal]{opacity:1;transform:none}.orbit-track{display:none}}
+
+/* Amplisell-inspired MarketLift theme */
+:root{--bg:#f2f3f9;--bg-deep:#e9eaf6;--surface:#fff;--surface-2:#eceafd;--text:#17142b;--muted:#625f78;--line:rgba(23,20,43,.1);--accent:#7c4dff;--accent-2:#8b5cf6;--accent-soft:#e4dcff;--nav:rgba(255,255,255,.92);--shadow:0 18px 50px rgba(76,55,160,.12);--hero-grid:rgba(124,77,255,.07);--radius-sm:12px;--radius-md:18px;--radius-lg:24px}
+body{font-family:Inter,sans-serif;background:radial-gradient(circle at 15% 0,rgba(139,92,246,.13),transparent 30%),var(--bg)}
+h1,h2,h3,.nav-brand,.mini-stat strong,.review-quote{font-family:Poppins,sans-serif;letter-spacing:-.035em}
+.container{width:min(1220px,calc(100% - 44px))}.section{padding:104px 0}
+.nav-shell{background:var(--nav);border-radius:18px;box-shadow:0 12px 36px rgba(76,55,160,.13);backdrop-filter:blur(16px)}
+.nav-links a{border-radius:10px}.nav-links a:hover,.nav-links a.active{background:var(--surface-2);color:var(--accent)}
+.btn{border-radius:12px;padding-inline:26px}.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 12px 28px rgba(124,77,255,.28)}.btn-primary:hover{background:linear-gradient(135deg,#6d3df2,#7c4dff)}.btn-secondary{background:#fff;border-color:var(--line)}
+.hero{min-height:auto;padding:168px 0 86px;text-align:center;background-image:none}.hero::after{background:radial-gradient(circle at 50% 18%,rgba(139,92,246,.2),transparent 34%),linear-gradient(to bottom,transparent 72%,var(--bg))}
+.hero-inner{grid-template-columns:1fr;gap:54px;justify-items:center}.hero-inner>div:first-child{max-width:980px}.hero-name{color:var(--accent)}.hero h1{margin-inline:auto}.hero-copy{margin-inline:auto}.hero-actions{justify-content:center}.hero-orbit{width:min(440px,82vw);background:rgba(255,255,255,.55);border-color:rgba(124,77,255,.2);box-shadow:var(--shadow)}.orbit-core{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff}.orbit-pill{border-radius:999px}
+.stats-strip{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);width:100%}
+.section-head{text-align:center;grid-template-columns:1fr;justify-items:center;max-width:860px;margin-inline:auto}.section-head .lead{margin-inline:auto}.eyebrow{color:var(--accent)}.eyebrow::before{display:none}
+.platform-list span{background:#fff;border-radius:999px;box-shadow:0 8px 24px rgba(76,55,160,.08)}
+.leader-card,.service-card,.result-card,.review-card,.engagement,.contact-panel,.founder-note{background:#fff;border-radius:22px;box-shadow:var(--shadow)}
+.service-grid{gap:18px;border:0}.service-card{border:1px solid var(--line);min-height:360px}.service-card:hover{background:#fbfaff;transform:translateY(-3px)}
+.process{gap:18px;border:0}.step{background:#fff;border:1px solid var(--line)!important;border-radius:20px;box-shadow:var(--shadow)}
+.results-stage{background:linear-gradient(180deg,#eceafd,#f2f3f9)}.result-card{border-radius:20px}.result-preview{background:#f7f7fc}.result-tag{border-radius:999px}
+.reviews-section{background:#f2f3f9}.review-head{text-align:center;grid-template-columns:1fr;justify-items:center}.review-card{border-radius:24px;min-height:300px}.review-monogram{border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff}.review-stars{color:#f5a623}
+.engagement.featured{background:linear-gradient(145deg,var(--accent),#5b2ee5);color:#fff}.engagement.featured p,.engagement.featured .engagement-label{color:#eee9ff}
+.contact-panel{overflow:hidden}.field input,.field textarea{background:#f7f7fc;border-radius:12px}
+footer{background:#120d24;color:#f4f1ff;margin-top:0}footer p,footer .footer-links a{color:#c9c2e8}
+.grow-amazon{background:#fff;border-block:1px solid var(--line)}.grow-intro{text-align:center;max-width:900px;margin:0 auto 48px}.grow-intro p{font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.45;color:var(--text);font-weight:600}.grow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grow-card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px}.grow-card b{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent);margin-bottom:20px}.grow-card h3{font-size:1.15rem;margin-bottom:10px}.grow-split{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}.grow-panel{border-radius:22px;padding:34px;background:linear-gradient(145deg,#17142b,#3b247c);color:#fff}.grow-panel p,.grow-panel li{color:#ddd6ff}.grow-panel ul{margin:18px 0 0;padding-left:20px}.grow-stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grow-stat{background:var(--surface-2);border-radius:20px;padding:28px}.grow-stat strong{display:block;font-family:Poppins;font-size:clamp(1.8rem,4vw,3rem);color:var(--accent);line-height:1}.grow-stat span{color:var(--muted);font-weight:600}
+@media(max-width:900px){.grow-grid{grid-template-columns:repeat(2,1fr)}.grow-split{grid-template-columns:1fr}}
+@media(max-width:640px){.section{padding:76px 0}.hero{padding-top:132px}.grow-grid,.grow-stats{grid-template-columns:1fr}.stats-strip{grid-template-columns:1fr}.review-card{padding:26px}.container{width:min(100% - 28px,680px)}}
   </style>
 </head>
 <body>
@@ -662,6 +687,7 @@
 
     <section class="section-tight platforms" aria-label="Marketplaces we manage"><div class="container platform-list"><span><b>01</b>Amazon</span><span><b>02</b>TikTok Shop</span><span><b>03</b>eBay</span></div></section>
 
+    <section class="section grow-amazon" id="grow-amazon"><div class="container"><div class="grow-intro" data-reveal><span class="eyebrow">Amazon growth</span><h2>How we grow Amazon</h2><p>We manage the full Amazon channel — ads, content, catalog, inventory coordination, compliance and strategy — so growth compounds instead of depending on disconnected tasks.</p></div><div class="grow-grid"><article class="grow-card" data-reveal><b>01</b><h3>Ads that scale</h3><p>PPC structure, keyword strategy and bid management focused on profitable visibility.</p></article><article class="grow-card" data-reveal><b>02</b><h3>Content that converts</h3><p>Listing SEO, imagery direction and A+ content built to turn search traffic into orders.</p></article><article class="grow-card" data-reveal><b>03</b><h3>Catalog control</h3><p>Variation structure, Brand Registry, storefront quality and listing health kept in order.</p></article><article class="grow-card" data-reveal><b>04</b><h3>Daily operations</h3><p>Account health, fulfillment coordination and weekly decisions behind steady growth.</p></article></div><div class="grow-split"><div class="grow-panel" data-reveal><h3>Operators, not observers</h3><p>Senior marketplace operators work inside the account and own the details.</p><ul><li>Clear targets and weekly priorities</li><li>Ads, content and catalog in one plan</li><li>Reporting tied to revenue decisions</li></ul></div><div class="grow-stats"><div class="grow-stat" data-reveal><strong>$551,716.60</strong><span>Amazon ordered product sales over twelve months</span></div><div class="grow-stat" data-reveal><strong>$77,937.19</strong><span>November 2026 ordered product sales</span></div></div></div></div></section>
     <section class="section about-section" id="about"><div class="container"><div class="section-head" data-reveal><div><span class="eyebrow">About the agency</span><h2>Marketplace operators,<br>not outside observers.</h2></div><p class="lead">We work inside the details that shape performance: account health, catalog structure, ads, fulfillment coordination, storefront quality and the weekly decisions behind growth.</p></div><div class="about-layout"><div class="about-copy" data-reveal><h3>A focused partner for ambitious brands.</h3><p>MarketLift brings Amazon, TikTok Shop and eBay work into one accountable operating plan. Strategy stays connected to execution, so priorities do not disappear between specialists.</p><p>Every engagement begins with the current commercial reality—what is working, what is creating risk and where focused action can make the biggest difference.</p></div><div class="about-stats" aria-label="Agency snapshot"><div class="about-stat"><strong><span data-counter="3">3</span></strong><span>Core marketplaces</span></div><div class="about-stat"><strong><span data-counter="5">5</span>+</strong><span>Years experience*</span></div><div class="about-stat"><strong><span data-counter="20">20</span>+</strong><span>Brand engagements*</span></div><div class="about-stat"><strong><span data-counter="500">500</span>+</strong><span>Listings managed*</span></div></div></div><p class="placeholder-note">*Draft figures — replace with verified agency totals before publication.</p></div></section>
 
     <section class="section leadership-section" id="leadership">
@@ -749,33 +775,10 @@
     <section class="section reviews-section" id="reviews">
       <div class="container">
         <div class="review-head" data-reveal>
-          <div><span class="eyebrow">Trusted by marketplace sellers</span><h2>Client Reviews</h2></div>
+          <div><span class="eyebrow">Trusted by marketplace sellers</span><h2>What Our Partners Say About Us</h2></div>
           <p class="lead">Direct feedback from founders and sellers who trusted our team with marketplace growth, sourcing and day-to-day execution.</p>
         </div>
-        <div class="review-grid">
-          <article class="review-card" data-reveal>
-            <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div>
-            <blockquote class="review-quote">“Meesam transformed my Amazon business — sales up 200% in Q1. His product research is exceptional.”</blockquote>
-            <div class="review-client"><span class="review-monogram" aria-hidden="true">JM</span><div class="review-person"><strong>James Mitchell</strong><span>Amazon Seller</span></div><span class="review-country">USA</span></div>
-          </article>
-          <article class="review-card" data-reveal>
-            <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div>
-            <blockquote class="review-quote">“Professional, responsive, incredibly knowledgeable. Took us from account setup to PPC — now a top seller in our category.”</blockquote>
-            <div class="review-client"><span class="review-monogram" aria-hidden="true">SC</span><div class="review-person"><strong>Sarah Chen</strong><span>Brand Owner</span></div><span class="review-country">UK</span></div>
-          </article>
-          <article class="review-card" data-reveal>
-            <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div>
-            <blockquote class="review-quote">“A game-changer for my wholesale business. His sourcing network saved us thousands.”</blockquote>
-            <div class="review-client"><span class="review-monogram" aria-hidden="true">AA</span><div class="review-person"><strong>Ahmed Al-Rashid</strong><span>E-commerce Entrepreneur</span></div><span class="review-country">UAE</span></div>
-          </article>
-          <article class="review-card" data-reveal>
-            <div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div>
-            <blockquote class="review-quote">“Revenue tripled in 2 months after launching on TikTok Shop with his content and listing strategy.”</blockquote>
-            <div class="review-client"><span class="review-monogram" aria-hidden="true">LR</span><div class="review-person"><strong>Lisa Rodriguez</strong><span>TikTok Shop Seller</span></div><span class="review-country">Canada</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
+        <div class="review-grid"><article class="review-card" data-reveal><div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div><blockquote class="review-quote">“Over the years, we've been disappointed by many outside agencies. It is so nice to have someone actually exceed our expectations. They do what they say they will do, respond quickly, and flex to meet the uniqueness of our company and products.”</blockquote><div class="review-client"><span class="review-monogram" aria-hidden="true">GT</span><div class="review-person"><strong>Gina Jacquart Thorsen</strong><span>CEO, Stormy Kromer</span></div></div></article><article class="review-card" data-reveal><div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div><blockquote class="review-quote">“I don't even want to try working with another provider, which speaks volumes. Their reports help us understand exactly where we're at on revenue, and their PPC skills are unmatched by anything I've seen before.”</blockquote><div class="review-client"><span class="review-monogram" aria-hidden="true">TB</span><div class="review-person"><strong>Tony Barlow</strong><span>Director of Marketing, Prolux</span></div></div></article><article class="review-card" data-reveal><div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div><blockquote class="review-quote">“I don't even want to try working with another provider, which speaks volumes. Their reports help us understand exactly where we're at on revenue, and their PPC skills are unmatched by anything I've seen before.”</blockquote><div class="review-client"><span class="review-monogram" aria-hidden="true">BD</span><div class="review-person"><strong>Brandi Dugal</strong><span>Owner &amp; CEO, The Fidget Game</span></div></div></article><article class="review-card" data-reveal><div class="review-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span><span class="review-score">5.0</span></div><blockquote class="review-quote">“They've integrated seamlessly with our team and truly feel like a division of our company. A one-stop shop for all things Amazon.”</blockquote><div class="review-client"><span class="review-monogram" aria-hidden="true">GA</span><div class="review-person"><strong>Gray Anderson</strong><span>Director, Nice Brands</span></div></div></article></div></div></section>
 
     <section class="section"><div class="container"><div class="section-head" data-reveal><div><span class="eyebrow">Engagement models</span><h2>Choose the structure<br>that fits the work.</h2></div><p class="lead">Start with an audit, commission a focused marketplace launch, or bring us in as an ongoing growth partner.</p></div><div class="engagement-grid">
       <article class="engagement" data-reveal><span class="engagement-label">Ongoing</span><h3>Monthly Growth Retainer</h3><p>Continuous marketplace management, campaign optimization and structured reporting.</p><a class="btn btn-secondary" href="#contact">Custom quote <span>↗</span></a></article>
